@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/trustverify.jpg" alt="Project banner" width="100%">
+</p>
 # TrustVerify — File Integrity Monitoring System
 
 **Detect unauthorized file modifications. Verify data integrity. Establish a foundation for system trust.**
